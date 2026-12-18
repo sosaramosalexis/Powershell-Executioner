@@ -2,7 +2,7 @@
 
 **Secure and controlled PowerShell operation execution engine.**
 
-PowerShell Executioner is the execution component in the PSI ecosystem. It is designed to receive structured operations prepared by [PowerShell Interpreter (PSI)](https://github.com/sosaramosalexis/PowerShell-Interpreter-PSI-), independently validate the request and its execution context, enforce execution policy, and—only when explicitly enabled by a trusted deployment—run the approved PowerShell operation in a controlled environment.
+PowerShell Executioner is the execution component in the PSI ecosystem. It is designed to receive structured operations prepared by [PowerShell Interpreter (PSI)](https://github.com/sosaramosalexis/PowerShell-Interpreter-PSI), independently validate the request and its execution context, enforce execution policy, and—only when explicitly enabled by a trusted deployment—run the approved PowerShell operation in a controlled environment.
 
 > **Project status: Foundation only.** This repository is being established. It does not yet provide a production execution engine, and no real PowerShell operation should be assumed to execute.
 
@@ -64,7 +64,7 @@ PSI and Executioner are separate repositories and separately deployable componen
 
 | Component | Responsibility |
 |---|---|
-| [PSI](https://github.com/sosaramosalexis/PowerShell-Interpreter-PSI-) | Interprets intent, discovers commands, validates and authorizes requests, and prepares structured operations. |
+| [PSI](https://github.com/sosaramosalexis/PowerShell-Interpreter-PSI) | Interprets intent, discovers commands, validates and authorizes requests, and prepares structured operations. |
 | **Executioner** | Independently validates trusted context and policy, then performs controlled execution when enabled. |
 | [Reporter](https://github.com/sosaramosalexis/Powershell-Reporter) | Records verifiable lifecycle events and provides audit/reporting capabilities. |
 
